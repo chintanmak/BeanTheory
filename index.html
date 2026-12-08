@@ -1,0 +1,1813 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BEAN THEORY — More Than Just a Cup | Specialty Coffee &amp; Coworking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'caramel-glow': '#C86D2D',
+        'olive-leaf': '#5F6F52',
+        'roast-gold': '#D4A373',
+        'light-primary': '#31170A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A2C1D',
+        'light-on-primary-container': '#FFDBCB',
+        'light-secondary': '#974805',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD9753',
+        'light-on-secondary-container': '#321300',
+        'light-tertiary': '#14220B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#29371F',
+        'light-on-tertiary-container': '#D6E8C5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#211A14',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E6D7CE',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E8',
+        'light-surface-container': '#FAEBE1',
+        'light-surface-container-high': '#F4E5DB',
+        'light-surface-container-highest': '#EFE0D6',
+        'light-on-surface': '#211A14',
+        'light-surface-variant': '#F1DFD7',
+        'light-on-surface-variant': '#50443F',
+        'light-outline': '#82746E',
+        'light-outline-variant': '#D4C3BC',
+        'light-inverse-surface': '#372F28',
+        'light-inverse-on-surface': '#FDEEE4',
+        'light-inverse-primary': '#ECBCA7',
+        'dark-primary': '#ECBCA7',
+        'dark-on-primary': '#47291A',
+        'dark-primary-container': '#4A2C1D',
+        'dark-on-primary-container': '#FFDBCB',
+        'dark-secondary': '#FFB68A',
+        'dark-on-secondary': '#522300',
+        'dark-secondary-container': '#914300',
+        'dark-on-secondary-container': '#FFDBC8',
+        'dark-tertiary': '#BBCCAA',
+        'dark-on-tertiary': '#26341C',
+        'dark-tertiary-container': '#29371F',
+        'dark-on-tertiary-container': '#D6E8C5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120C',
+        'dark-on-background': '#EFE0D6',
+        'dark-surface': '#19120C',
+        'dark-surface-dim': '#19120C',
+        'dark-surface-bright': '#403831',
+        'dark-surface-container-lowest': '#130D08',
+        'dark-surface-container-low': '#211A14',
+        'dark-surface-container': '#261E18',
+        'dark-surface-container-high': '#302822',
+        'dark-surface-container-highest': '#3C332D',
+        'dark-on-surface': '#EFE0D6',
+        'dark-surface-variant': '#50443F',
+        'dark-on-surface-variant': '#D4C3BC',
+        'dark-outline': '#9D8E87',
+        'dark-outline-variant': '#50443F',
+        'dark-inverse-surface': '#EFE0D6',
+        'dark-inverse-on-surface': '#372F28',
+        'dark-inverse-primary': '#7A5645',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '14px',
+        'md': '18px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '400ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&amp;family=Raleway:wght@400;500;600;700;800&amp;family=Spline+Sans+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+
+    /* Subtle organic grain overlay */
+    .grain-overlay {
+      background-image: radial-gradient(rgba(49, 23, 10, 0.05) 1px, transparent 0);
+      background-size: 16px 16px;
+    }
+
+    /* Steam rising animation */
+    @keyframes steamRise {
+      0% { transform: translateY(0) scaleX(1); opacity: 0; }
+      30% { opacity: 0.55; }
+      70% { opacity: 0.35; }
+      100% { transform: translateY(-44px) scaleX(1.35); opacity: 0; }
+    }
+    .steam-wisp {
+      animation: steamRise 3.2s ease-in-out infinite;
+    }
+    .steam-wisp-2 {
+      animation: steamRise 3.8s ease-in-out 1.1s infinite;
+    }
+    .steam-wisp-3 {
+      animation: steamRise 3.5s ease-in-out 2.2s infinite;
+    }
+
+    /* Mascot idle float & dance */
+    @keyframes mascotFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(1.5deg); }
+    }
+    .mascot-float {
+      animation: mascotFloat 4s ease-in-out infinite;
+    }
+
+    /* Custom Coffee Bean Cursor */
+    body.custom-cursor-active, body.custom-cursor-active a, body.custom-cursor-active button {
+      cursor: none !important;
+    }
+    #bean-cursor {
+      position: fixed;
+      top: 0; left: 0;
+      width: 22px; height: 22px;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      transition: width 150ms ease, height 150ms ease, opacity 150ms ease;
+    }
+    #bean-cursor.expanded {
+      width: 36px; height: 36px;
+    }
+    .bean-trail-dot {
+      position: fixed;
+      width: 8px; height: 8px;
+      pointer-events: none;
+      z-index: 9998;
+      border-radius: 9999px;
+      background-color: #974805;
+      opacity: 0.65;
+      transform: translate(-50%, -50%);
+    }
+
+    /* Horizontal scroll gallery scrollbar hide */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .steam-wisp, .steam-wisp-2, .steam-wisp-3, .mascot-float {
+        animation: none !important;
+      }
+      #bean-cursor { display: none !important; }
+      body.custom-cursor-active, body.custom-cursor-active a, body.custom-cursor-active button {
+        cursor: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary selection:text-light-on-secondary overflow-x-clip">
+
+  <!-- Custom Coffee Bean Cursor -->
+  <div id="bean-cursor" class="hidden md:block opacity-0" aria-hidden="true">
+    <svg viewBox="0 0 32 32" class="w-full h-full drop-shadow-md">
+      <ellipse cx="16" cy="16" rx="11" ry="14" fill="#31170A" stroke="#FD9753" stroke-width="1.5" transform="rotate(-18 16 16)"></ellipse>
+      <path d="M12 6 C17 12, 15 20, 20 26" fill="none" stroke="#FD9753" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </div>
+
+  <!-- Floating Navigation Bar -->
+  <header class="fixed top-4 inset-x-0 z-50 px-gutter-md md:px-gutter-xl pointer-events-none">
+    <nav aria-label="Primary Navigation" class="pointer-events-auto max-w-7xl mx-auto rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant shadow-lg px-gutter-md md:px-gutter-lg py-2.5 flex items-center justify-between gap-gutter-md">
+      <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary rounded-full pr-2">
+        <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center transition-transform duration-state-change group-hover:rotate-12">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">coffee</span>
+        </span>
+        <span data-design-text-token="title-md" class="font-display text-title-md font-bold tracking-tight text-light-primary">BEAN THEORY</span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-gutter-lg">
+        <li><a href="#home" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Home</a></li>
+        <li><a href="#menu" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Coffee Menu</a></li>
+        <li><a href="#story" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Our Story</a></li>
+        <li><a href="#cafe" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">The Café</a></li>
+        <li><a href="#workspace" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Workspace</a></li>
+        <li><a href="#community" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Community</a></li>
+        <li><a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="cursor-toggle-btn" type="button" title="Toggle coffee bean cursor" aria-label="Toggle custom coffee bean cursor" class="hidden md:inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">ads_click</span>
+        </button>
+
+        <button id="open-cart-btn" type="button" aria-label="Open coffee bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-variant transition-colors">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="cart-count-badge" class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </button>
+
+        <a href="#workspace" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-transform duration-state-change hover:-translate-y-0.5">
+          <span data-design-text-token="label-lg">Book a Workspace</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open mobile navigation" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION: Immersive 3D Coffee Experience -->
+    <section id="home" class="relative min-h-[1024px] pt-28 pb-16 px-gutter-md md:px-gutter-xl bg-light-surface grain-overlay flex flex-col justify-between overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center my-auto">
+        <!-- Hero Editorial Copy -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg z-10">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-light-surface-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-light-secondary text-body-md" aria-hidden="true">local_cafe</span>
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-primary uppercase tracking-wider">BEAN THEORY • MORE THAN JUST A CUP</span>
+          </div>
+
+          <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-primary text-balance">
+            GOOD COFFEE. GOOD PEOPLE. GREAT IDEAS.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Small-batch specialty roasts, playful 3D craft, and sunlit coworking corners designed for builders, writers, and neighborhood regulars.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container shadow-md">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">coffee</span>
+              <span data-design-text-token="label-lg">Explore Our Coffee</span>
+            </a>
+
+            <a href="#workspace" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chair_alt</span>
+              <span data-design-text-token="label-lg">Find Your Spot</span>
+            </a>
+          </div>
+
+          <!-- Quick Café & Coworking Pulse -->
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant max-w-lg">
+            <div>
+              <p class="font-mono text-title-lg text-light-secondary tabular-nums">92 pts</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Q-Graded Micro-Lots</p>
+            </div>
+            <div>
+              <p class="font-mono text-title-lg text-light-primary tabular-nums">1 Gbps</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Fiber Coworking</p>
+            </div>
+            <div>
+              <p class="font-mono text-title-lg text-light-tertiary tabular-nums">18 Seats</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Open Right Now</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero 3D Interactive Coffee Cup Stage -->
+        <div class="lg:col-span-6 relative flex items-center justify-center min-h-96 md:min-h-[520px]">
+          <div class="absolute inset-4 rounded-full bg-light-surface-container border border-light-outline-variant/60"></div>
+
+          <!-- Three.js Canvas -->
+          <canvas id="hero-3d-canvas" class="relative z-10 w-full h-96 md:h-[520px] rounded-xl"></canvas>
+
+          <!-- WebGL Fallback Stylized 3D Cup (hidden when WebGL is active) -->
+          <div id="hero-webgl-fallback" class="hidden relative z-10 flex flex-col items-center justify-center p-gutter-xl">
+            <div class="flex gap-gutter-md mb-2" aria-hidden="true">
+              <div class="w-3 h-10 rounded-full bg-light-secondary/30 blur-sm steam-wisp"></div>
+              <div class="w-4 h-12 rounded-full bg-light-primary/20 blur-sm steam-wisp-2"></div>
+              <div class="w-3 h-10 rounded-full bg-light-secondary/30 blur-sm steam-wisp-3"></div>
+            </div>
+            <svg viewBox="0 0 220 200" class="w-64 h-64 drop-shadow-xl" aria-label="3D Coffee Cup Illustration">
+              <ellipse cx="110" cy="175" rx="75" ry="14" fill="#D4C3BC"></ellipse>
+              <path d="M50 65 L65 162 C67 174 153 174 155 162 L170 65 Z" fill="#FFF1E8" stroke="#31170A" stroke-width="4"></path>
+              <path d="M167 80 C195 80 198 128 160 132" fill="none" stroke="#31170A" stroke-width="10" stroke-linecap="round"></path>
+              <ellipse cx="110" cy="65" rx="60" ry="18" fill="#4A2C1D" stroke="#31170A" stroke-width="3"></ellipse>
+              <path d="M88 64 C96 54, 124 54, 132 64 C122 72, 98 72, 88 64 Z" fill="#FFF8F5"></path>
+            </svg>
+          </div>
+
+          <!-- Floating Bean Buddy Mascot Badge -->
+          <button type="button" data-mascot="Bean Buddy" data-quote="Freshly roasted at 6 AM—ready to fuel your next big idea!" class="mascot-trigger absolute bottom-6 left-4 md:left-8 z-20 flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-lg hover:-translate-y-1 transition-transform">
+            <svg viewBox="0 0 36 36" class="w-8 h-8 mascot-float" aria-hidden="true">
+              <ellipse cx="18" cy="18" rx="11" ry="14" fill="#4A2C1D" transform="rotate(-10 18 18)"></ellipse>
+              <circle cx="14" cy="15" r="2" fill="#FFFFFF"></circle>
+              <circle cx="22" cy="15" r="2" fill="#FFFFFF"></circle>
+              <path d="M14 21 Q18 25 22 21" fill="none" stroke="#FD9753" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-body-sm font-bold text-light-primary">Bean Buddy</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="max-w-7xl mx-auto w-full flex items-center justify-between pt-gutter-md">
+        <a href="#story" class="inline-flex items-center gap-gutter-sm font-mono text-label-sm text-light-on-surface-variant hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-title-md animate-bounce" aria-hidden="true">south</span>
+          <span>SCROLL TO ENTER THE ROAST</span>
+        </a>
+        <span class="hidden sm:inline font-mono text-label-sm text-light-on-surface-variant tabular-nums">OPEN DAILY 07:00 — 22:00</span>
+      </div>
+    </section>
+
+    <!-- 2. CINEMATIC SCROLL STORYTELLING: From Farm to Cup -->
+    <section id="story" class="relative bg-dark-surface text-dark-on-surface py-24 px-gutter-md md:px-gutter-xl overflow-hidden">
+      <div class="max-w-7xl mx-auto flex flex-col gap-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-widest">OUR COFFEE STORYTELLING</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-primary text-balance">
+              From Misty Highlands to Your Morning Ritual.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+              Every cup at BEAN THEORY is traceable to a single family farm, roasted in small 12kg batches, and dialed in every morning by our head baristas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive Bean-to-Cup Timeline Morph -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-dark-surface-container rounded-xl border border-dark-outline-variant p-gutter-lg md:p-gutter-xl">
+          <div class="lg:col-span-5 flex flex-col items-center justify-center gap-gutter-md py-gutter-lg">
+            <div class="relative w-56 h-56 rounded-full bg-dark-surface-container-highest border border-dark-outline-variant flex items-center justify-center">
+              <svg id="story-morph-svg" viewBox="0 0 160 160" class="w-40 h-40 transition-transform duration-500" aria-hidden="true">
+                <!-- Dynamic stage visual updated by JS -->
+                <circle cx="80" cy="80" r="56" fill="#4A2C1D" stroke="#FFB68A" stroke-width="3"></circle>
+                <path id="story-morph-path" d="M62 45 C82 70, 74 95, 96 115" fill="none" stroke="#FFB68A" stroke-width="6" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="text-center">
+              <p id="story-stage-badge" class="font-mono text-label-sm text-dark-secondary uppercase">STAGE 01 / 04</p>
+              <h3 id="story-stage-title" class="font-headline text-headline-md text-dark-on-surface mt-1">High-Altitude Sourcing</h3>
+              <p id="story-stage-desc" class="font-body text-body-md text-dark-on-surface-variant mt-2 max-w-sm">Hand-picked ripe cherries at 1,850m in Tarrazú &amp; Yirgacheffe.</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <button type="button" data-story-step="0" class="story-step-btn text-left p-gutter-lg rounded-lg bg-dark-surface-container-high border-2 border-dark-secondary transition-colors">
+              <span class="font-mono text-label-sm text-dark-secondary">01 • SOURCING</span>
+              <h4 class="font-title text-title-lg text-dark-on-surface mt-1">Direct-Trade Farms</h4>
+              <p class="font-body text-body-sm text-dark-on-surface-variant mt-2">100% shade-grown Arabica harvested at peak sugar maturity.</p>
+            </button>
+
+            <button type="button" data-story-step="1" class="story-step-btn text-left p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-secondary transition-colors">
+              <span class="font-mono text-label-sm text-dark-secondary">02 • ROASTING</span>
+              <h4 class="font-title text-title-lg text-dark-on-surface mt-1">Small-Batch Drum</h4>
+              <p class="font-body text-body-sm text-dark-on-surface-variant mt-2">Precision airflow roasting to caramelize natural sugars without bitterness.</p>
+            </button>
+
+            <button type="button" data-story-step="2" class="story-step-btn text-left p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-secondary transition-colors">
+              <span class="font-mono text-label-sm text-dark-secondary">03 • BREWING</span>
+              <h4 class="font-title text-title-lg text-dark-on-surface mt-1">Grind &amp; Extraction</h4>
+              <p class="font-body text-body-sm text-dark-on-surface-variant mt-2">93°C remineralized water, 9 bars of pressure, 28-second golden pull.</p>
+            </button>
+
+            <button type="button" data-story-step="3" class="story-step-btn text-left p-gutter-lg rounded-lg bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-secondary transition-colors">
+              <span class="font-mono text-label-sm text-dark-secondary">04 • THE CUP</span>
+              <h4 class="font-title text-title-lg text-dark-on-surface mt-1">Velvet Micro-Foam</h4>
+              <p class="font-body text-body-sm text-dark-on-surface-variant mt-2">Poured with hand-crafted latte art into warm ceramic stoneware.</p>
+            </button>
+          </div>
+        </div>
+
+        <!-- Parallax Origin & Roastery Photography -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSJpUz2h9HqDJdt4c0qQDvwHAyUJ3a-NbjcLQIDSrU3T2Go3m9qZdjnpzixUVW8GXapaZFUvZIZUuGInFeqRc0v7eYL_99GVanvbbw0IJLHYLN0tbRWquDmnyUxz5rkN4gfboTrdPQ2ZYCqWL_ZJRBlE2J1gz5lzcvQI_GzP-1ZrpNh1kMtVwsDqIWXBzHC7Mrh_-hc0YXhfFiPu4QW0-TckKYzS6Rdt8Bmaw_WA_GjIjvOaBNN1SqBa202TI" alt="Misty highland coffee plantation" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500">
+            <figcaption class="p-gutter-md">
+              <p class="font-title text-title-md text-dark-primary">Tarrazú &amp; Sidamo</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Single-origin washed &amp; honey-processed harvests.</p>
+            </figcaption>
+          </figure>
+          <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0WBOmJuT0EmyA-pzJzR75yG1UkgZc-0ILH9vX-jj3wLmM5ifTZyMaQMQ_rmj0y88ON-82mj3CARhDBkcxYFNRJ2T14m8CVZs-JGIJlbazi0fig0IiIruRL1JfYpYV8OHwcZJYicC5SeFQB0OKnbW43k5g7baAg7DRqCIhwutbaOXKFzIl_KepSpU_P65mXFS8KikWGoawg1Uq7yqkf5O3ysEgqe_muAwqlTJ5zeOHWbpRRVKTATLPeQ8vkS-nFw" alt="Freshly roasted coffee beans cooling tray" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500">
+            <figcaption class="p-gutter-md">
+              <p class="font-title text-title-md text-dark-primary">Roasted Every Tuesday</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">Light-medium profiles highlighting stone fruit &amp; cocoa.</p>
+            </figcaption>
+          </figure>
+          <figure class="rounded-lg overflow-hidden bg-dark-surface-container border border-dark-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDt8nDlmvuvP1kqb0FgodpUhle7TIZCW1D9mLWdRXUhygy28YF3vC7zU4YvzAELzEmmWkSNobcNoW7yxE8bycyHj94CzaL3B4f7IMdz1uc48AM7KbaGnysaOHkbb-BCzlbrL0BsXrP233TcMg44Hd1p2W_yMlufsAIWJy2N8pZEcXKep2g0yKgisZsCF4I5_kd1jz36OsrNfNOS--60mevcxhygUyoEqzZaf0YpTdx_Pz0-D2O4nccJED3s" alt="Barista crafting pour-over coffee" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition-transform duration-500">
+            <figcaption class="p-gutter-md">
+              <p class="font-title text-title-md text-dark-primary">Slow-Bar Precision</p>
+              <p class="font-body text-body-sm text-dark-on-surface-variant">V60, Chemex, and Kyoto slow-drip cold extraction.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COFFEE CHARACTERS & MASCOTS -->
+    <section id="mascots" class="py-20 px-gutter-md md:px-gutter-xl bg-light-surface-container-low grain-overlay">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">THE BEAN THEORY CREW</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary mt-1">
+              Meet Our Coffee Characters
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Hover or tap any mascot to hear their daily brew tip and personality.
+          </p>
+        </div>
+
+        <!-- Speech Bubble Banner -->
+        <div id="mascot-speech-box" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md shadow-sm">
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">chat_bubble</span>
+          <div>
+            <p id="mascot-speech-name" class="font-title text-title-md text-light-primary">Mr. Espresso says:</p>
+            <p id="mascot-speech-text" class="font-body text-body-md text-light-on-surface-variant">&#34;Double shot, no excuses. Let&#39;s ship something brilliant today.&#34;</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-gutter-md items-stretch">
+          <!-- Mr. Espresso -->
+          <button type="button" data-mascot="Mr. Espresso" data-quote="Double shot, no excuses. Let&#39;s ship something brilliant today." class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <rect x="20" y="28" width="40" height="36" rx="8" fill="#31170A"></rect>
+              <path d="M60 36 C70 36 70 52 60 52" fill="none" stroke="#31170A" stroke-width="5" stroke-linecap="round"></path>
+              <ellipse cx="40" cy="28" rx="20" ry="6" fill="#C86D2D"></ellipse>
+              <rect x="25" y="38" width="12" height="7" rx="2" fill="#FFFFFF"></rect>
+              <rect x="43" y="38" width="12" height="7" rx="2" fill="#FFFFFF"></rect>
+              <circle cx="31" cy="41.5" r="2" fill="#211A14"></circle>
+              <circle cx="49" cy="41.5" r="2" fill="#211A14"></circle>
+              <path d="M33 53 Q40 57 47 53" fill="none" stroke="#FD9753" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Mr. Espresso</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Bold &amp; Focused</span>
+          </button>
+
+          <!-- Bean Buddy -->
+          <button type="button" data-mascot="Bean Buddy" data-quote="I dance whenever someone orders a single-origin pour-over!" class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <ellipse cx="40" cy="42" rx="22" ry="28" fill="#603F2F" transform="rotate(-12 40 42)"></ellipse>
+              <path d="M34 18 C44 35 36 50 45 66" fill="none" stroke="#31170A" stroke-width="3" stroke-linecap="round"></path>
+              <circle cx="32" cy="36" r="3" fill="#FFFFFF"></circle>
+              <circle cx="48" cy="36" r="3" fill="#FFFFFF"></circle>
+              <path d="M34 48 Q40 54 46 48" fill="none" stroke="#FD9753" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Bean Buddy</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Always Dancing</span>
+          </button>
+
+          <!-- Cappuccino Cat -->
+          <button type="button" data-mascot="Cappuccino Cat" data-quote="Purr-fect micro-foam at 65°C. Come pet my ear by the window seat!" class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <path d="M20 38 L26 66 L54 66 L60 38 Z" fill="#FFF1E8" stroke="#31170A" stroke-width="3"></path>
+              <circle cx="40" cy="32" r="14" fill="#D4A373"></circle>
+              <polygon points="27,25 26,12 36,20" fill="#D4A373"></polygon>
+              <polygon points="53,25 54,12 44,20" fill="#D4A373"></polygon>
+              <circle cx="35" cy="31" r="2" fill="#211A14"></circle>
+              <circle cx="45" cy="31" r="2" fill="#211A14"></circle>
+              <path d="M37 36 Q40 39 43 36" fill="none" stroke="#211A14" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Cappuccino Cat</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Cozy &amp; Curious</span>
+          </button>
+
+          <!-- Mocha Monster -->
+          <button type="button" data-mascot="Mocha Monster" data-quote="70% dark Valrhona cocoa meets double espresso. Zero regrets!" class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <rect x="18" y="20" width="44" height="46" rx="18" fill="#4A2C1D"></rect>
+              <circle cx="32" cy="38" r="5" fill="#FFFFFF"></circle>
+              <circle cx="48" cy="38" r="5" fill="#FFFFFF"></circle>
+              <circle cx="33" cy="38" r="2.2" fill="#211A14"></circle>
+              <circle cx="49" cy="38" r="2.2" fill="#211A14"></circle>
+              <path d="M30 52 Q40 58 50 52" fill="none" stroke="#FFDBCB" stroke-width="2.5" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Mocha Monster</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Sweet Tooth</span>
+          </button>
+
+          <!-- Latte Artist -->
+          <button type="button" data-mascot="Latte Artist" data-quote="Every rosetta is a tiny canvas. Ask me for a swan on your oat flat white!" class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <circle cx="40" cy="40" r="24" fill="#974805"></circle>
+              <circle cx="40" cy="40" r="19" fill="#FFF8F5"></circle>
+              <path d="M40 28 C33 34 33 44 40 50 C47 44 47 34 40 28 Z" fill="#C86D2D"></path>
+              <circle cx="34" cy="37" r="2" fill="#31170A"></circle>
+              <circle cx="46" cy="37" r="2" fill="#31170A"></circle>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Latte Artist</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Creative Pourer</span>
+          </button>
+
+          <!-- Croissant Companion -->
+          <button type="button" data-mascot="Croissant Companion" data-quote="48-hour laminated French butter pastry—fresh from the oven at 7:30 AM!" class="mascot-trigger group p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center text-center gap-gutter-sm hover:-translate-y-1.5 transition-transform">
+            <svg viewBox="0 0 80 80" class="w-20 h-20 mascot-float" aria-hidden="true">
+              <path d="M16 48 C16 28 64 28 64 48 C64 58 50 56 40 56 C30 56 16 58 16 48 Z" fill="#D4A373" stroke="#974805" stroke-width="2.5"></path>
+              <circle cx="33" cy="42" r="2.2" fill="#31170A"></circle>
+              <circle cx="47" cy="42" r="2.2" fill="#31170A"></circle>
+              <path d="M36 48 Q40 51 44 48" fill="none" stroke="#31170A" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <span class="font-title text-title-md text-light-primary">Croissant Companion</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Golden &amp; Flaky</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COFFEE MENU — Interactive Product Showcase -->
+    <section id="menu" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+          <div>
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">CRAFTED TO ORDER</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary mt-1">
+              The Coffee &amp; Bakery Menu
+            </h2>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative w-full lg:w-80">
+            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-light-on-surface-variant" aria-hidden="true">search</span>
+            <input id="menu-search-input" type="search" placeholder="Search drinks, origins, pastries..." aria-label="Search coffee menu" class="w-full pl-11 pr-4 py-2.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md focus:ring-2 focus:ring-light-secondary focus:border-light-secondary">
+          </div>
+        </div>
+
+        <!-- Category Filter Chips -->
+        <div id="menu-category-chips" class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Menu categories">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Product Grid -->
+        <div id="menu-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE CAFÉ EXPERIENCE — Horizontal Gallery & Interactive Floor Plan -->
+    <section id="cafe" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface-container grain-overlay">
+      <div class="max-w-7xl mx-auto flex flex-col gap-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">OUR THIRD PLACE</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary mt-1">
+              Inside BEAN THEORY
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Warm travertine counters, sunlit olive courtyards, and acoustic timber nooks built for slow mornings and deep focus.
+          </p>
+        </div>
+
+        <!-- Horizontal Scroll Gallery -->
+        <div class="flex gap-gutter-lg overflow-x-auto overscroll-x-contain no-scrollbar pb-gutter-sm snap-x">
+          <article class="min-w-80 md:min-w-[460px] snap-start rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDt8nDlmvuvP1kqb0FgodpUhle7TIZCW1D9mLWdRXUhygy28YF3vC7zU4YvzAELzEmmWkSNobcNoW7yxE8bycyHj94CzaL3B4f7IMdz1uc48AM7KbaGnysaOHkbb-BCzlbrL0BsXrP233TcMg44Hd1p2W_yMlufsAIWJy2N8pZEcXKep2g0yKgisZsCF4I5_kd1jz36OsrNfNOS--60mevcxhygUyoEqzZaf0YpTdx_Pz0-D2O4nccJED3s" alt="Specialty pour-over coffee bar" loading="lazy" class="w-full h-64 object-cover">
+            <div class="p-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary">The Slow-Bar Counter</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Watch your single-origin brew extracted live on copper kettles.</p>
+            </div>
+          </article>
+          <article class="min-w-80 md:min-w-[460px] snap-start rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBES-OINe3M3hu5bSFvtPtCOciZOxAfBcV136UJrsUWIYu8kFXI1zOzOJXghhBRFQxg7g2KuUiHJIzMS0mI0x1FkQYZHX4mhJqoAMi1ruzxMxW5519QYOKyPtpLpgAuMiUqElfAPxpgDneKCBt9zARE1JjKLRprdMJkS5u8soRe_rifgBZBn9anLFECg4qGIQmqEvkPCBHPfcqtZ8C-YYa8iaFQuUArt3nXIIz6eOkEd92QCc3ya_d761tVdpS" alt="Oak community coworking tables" loading="lazy" class="w-full h-64 object-cover">
+            <div class="p-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary">Community Oak Lounge</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Long shared tables with hidden USB-C power strips &amp; warm pendants.</p>
+            </div>
+          </article>
+          <article class="min-w-80 md:min-w-[460px] snap-start rounded-xl overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIXnjrhbWTb3QMSlJ1j-yu-m_e8Bm8gfy0Zim_oVtLhtFljYOTWlUW113WsjWbvGbSsRBhO4cGBQ2aL-n6HYeKXMHB-r4Bo9VHpXXH7DKtx-sDGY7VE9HC0SDbq81IMEcnaJhsI5FJNM3VCfivQa5qg3lHrgIgRvxrQidhLYpVCbadDkhvZ7lv3XoZ-yx3Ke8Buht37D38Tc56v34a6Toxg1Cxk6RKE2G8wB7dk7PUyso0TRWtdK-GuOTv" alt="Sunlit outdoor olive patio" loading="lazy" class="w-full h-64 object-cover">
+            <div class="p-gutter-md">
+              <h3 class="font-title text-title-lg text-light-primary">The Olive Courtyard</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Pet-friendly outdoor seating shaded by Mediterranean olive trees.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Café Floor Plan -->
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7">
+            <div class="flex items-center justify-between mb-gutter-md">
+              <h3 class="font-headline text-headline-md text-light-primary">Interactive Café Floor Plan</h3>
+              <span class="font-mono text-label-sm text-olive-leaf">TAP A ZONE TO EXPLORE</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-md p-gutter-md rounded-lg bg-light-surface-container border border-light-outline-variant">
+              <button type="button" data-zone="bar" class="floor-zone-btn p-gutter-md rounded-md bg-light-primary text-light-on-primary text-left transition-transform hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">coffee_maker</span>
+                <p class="font-title text-title-md mt-2">Espresso Bar</p>
+                <p class="font-mono text-label-sm opacity-80">6 Bar Stools</p>
+              </button>
+              <button type="button" data-zone="community" class="floor-zone-btn p-gutter-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-left transition-transform hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">groups</span>
+                <p class="font-title text-title-md mt-2">Oak Table</p>
+                <p class="font-mono text-label-sm text-light-on-surface-variant">14 Seats</p>
+              </button>
+              <button type="button" data-zone="quiet" class="floor-zone-btn p-gutter-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-left transition-transform hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">headphones</span>
+                <p class="font-title text-title-md mt-2">Quiet Booths</p>
+                <p class="font-mono text-label-sm text-light-on-surface-variant">8 Focus Desks</p>
+              </button>
+              <button type="button" data-zone="pod" class="floor-zone-btn p-gutter-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-left transition-transform hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">meeting_room</span>
+                <p class="font-title text-title-md mt-2">Glass Pod</p>
+                <p class="font-mono text-label-sm text-light-on-surface-variant">4-6 Team Room</p>
+              </button>
+              <button type="button" data-zone="patio" class="floor-zone-btn col-span-2 p-gutter-md rounded-md bg-light-tertiary-container text-light-on-tertiary-container text-left transition-transform hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">deck</span>
+                <p class="font-title text-title-md mt-2">Olive Courtyard Patio</p>
+                <p class="font-mono text-label-sm opacity-90">12 Sunlit Tables • Dog Friendly</p>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span id="zone-detail-badge" class="self-start px-gutter-md py-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm">AVAILABLE NOW</span>
+            <h4 id="zone-detail-title" class="font-headline text-headline-md text-light-primary">The Espresso Bar</h4>
+            <p id="zone-detail-desc" class="font-body text-body-md text-light-on-surface-variant">Sit front-row with our head baristas, sample experimental micro-lots, and enjoy fast counter service.</p>
+            <div id="zone-detail-specs" class="flex flex-wrap gap-gutter-sm">
+              <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container font-mono text-label-sm text-light-on-surface">1 Gbps Wi-Fi</span>
+              <span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container font-mono text-label-sm text-light-on-surface">Tasting Flights</span>
+            </div>
+            <a href="#workspace" class="self-start mt-2 inline-flex items-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+              <span>Reserve This Zone</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COWORKING & CREATIVE WORKSPACE -->
+    <section id="workspace" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7">
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">WORK FROM OUR CAFÉ</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary mt-1">
+              Creative Coworking &amp; Passes
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Built for developers, designers, and remote teams. Every pass includes 1 Gbps fiber, power at every seat, and barista-crafted fuel.
+            </p>
+          </div>
+        </div>
+
+        <!-- Workspace Zones & Passes Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-gutter-md items-stretch" id="workspace-passes-grid">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Interactive Workspace Booking Form -->
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <form id="workspace-booking-form" class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="sm:col-span-2">
+              <h3 class="font-headline text-headline-md text-light-primary">Book Your Workspace</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Instant confirmation. Demo booking saved locally.</p>
+            </div>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Select Pass / Plan</span>
+              <select id="book-pass" class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-body text-body-md text-light-on-surface">
+                <option value="2-Hour Work Pass|99">2-Hour Work Pass (₹99)</option>
+                <option value="Half-Day Pass|179">Half-Day Pass (₹179)</option>
+                <option value="Full-Day Pass|299" selected>Full-Day Pass (₹299)</option>
+                <option value="Weekly Membership|1199">Weekly Membership (₹1,199)</option>
+                <option value="Monthly Membership|3499">Monthly Membership (₹3,499)</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Preferred Zone</span>
+              <select id="book-zone" class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-body text-body-md text-light-on-surface">
+                <option>Quiet Focus Zone</option>
+                <option>Community Oak Table</option>
+                <option>Private Glass Pod</option>
+                <option>Olive Courtyard Patio</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Date</span>
+              <input id="book-date" type="date" required class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Time Slot</span>
+              <select id="book-time" class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-mono text-mono-md text-light-on-surface">
+                <option>08:00 AM — Morning Focus</option>
+                <option>12:30 PM — Afternoon Flow</option>
+                <option>05:00 PM — Evening Sprint</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Seats</span>
+              <input id="book-seats" type="number" min="1" max="8" value="1" class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-mono text-mono-md text-light-on-surface tabular-nums">
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-lg text-light-primary">Your Name</span>
+              <input id="book-name" type="text" required placeholder="Aarav Sharma" class="rounded-md bg-light-surface-container-lowest border-light-outline-variant font-body text-body-md text-light-on-surface">
+            </label>
+
+            <div class="sm:col-span-2 pt-2">
+              <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+                <span>Confirm Workspace Booking</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Live Booking Summary & Confirmation -->
+          <div class="lg:col-span-5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="font-mono text-label-sm text-light-secondary uppercase">LIVE BOOKING SUMMARY</span>
+              <h4 id="summary-pass-name" class="font-headline text-headline-md text-light-primary mt-1">Full-Day Pass</h4>
+              <p id="summary-zone-name" class="font-body text-body-sm text-light-on-surface-variant">Quiet Focus Zone • 1 Seat</p>
+
+              <ul class="mt-gutter-md space-y-2 font-body text-body-sm text-light-on-surface">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-olive-leaf text-body-md" aria-hidden="true">check_circle</span> 1 Gbps Symmetric Wi-Fi</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-olive-leaf text-body-md" aria-hidden="true">check_circle</span> Universal Power &amp; USB-C</li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-olive-leaf text-body-md" aria-hidden="true">check_circle</span> 2 Complimentary Espresso Drinks</li>
+              </ul>
+            </div>
+
+            <div class="pt-gutter-md border-t border-light-outline-variant flex items-baseline justify-between">
+              <span class="font-label text-label-lg text-light-on-surface-variant">Estimated Total</span>
+              <span id="summary-total-price" class="font-mono text-headline-lg text-light-primary tabular-nums">₹299</span>
+            </div>
+
+            <div id="booking-confirmation-banner" class="hidden rounded-md bg-light-tertiary-container text-light-on-tertiary-container p-gutter-md font-body text-body-sm">
+              <!-- Populated on submit -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COMMUNITY & EVENTS -->
+    <section id="community" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">GATHER &amp; LEARN</span>
+            <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-primary mt-1">
+              The Coffee Community
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+            Latte art throwdowns, founder mornings, developer hack nights, and weekend board game socials.
+          </p>
+        </div>
+
+        <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. COFFEE SUBSCRIPTION & BEAN CLUB LOYALTY -->
+    <section id="subscription" class="py-24 px-gutter-md md:px-gutter-xl bg-dark-surface text-dark-on-surface">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+        <!-- Subscription Configurator -->
+        <div class="lg:col-span-7 rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div>
+            <span class="font-mono text-label-sm text-dark-secondary uppercase tracking-wider">ROASTED TO YOUR DOOR</span>
+            <h2 class="font-display text-headline-lg text-dark-primary mt-1">Coffee Subscription</h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant mt-2">
+              Never run out of morning fuel. Save 15% on freshly roasted Chikmagalur &amp; single-origin beans delivered across India.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md mt-gutter-lg">
+              <div>
+                <p class="font-label text-label-lg text-dark-on-surface mb-2">Delivery Cadence</p>
+                <div class="flex gap-gutter-sm">
+                  <button type="button" data-sub-freq="Weekly" data-sub-price="299" class="sub-freq-btn flex-1 py-2.5 px-3 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg">Weekly (₹299)</button>
+                  <button type="button" data-sub-freq="Monthly" data-sub-price="999" class="sub-freq-btn flex-1 py-2.5 px-3 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg">Monthly (₹999)</button>
+                </div>
+              </div>
+              <div>
+                <p class="font-label text-label-lg text-dark-on-surface mb-2">Preferred Roast</p>
+                <select id="sub-roast-select" class="w-full rounded-full bg-dark-surface-container-high border-dark-outline-variant text-dark-on-surface font-body text-body-md px-4 py-2.5">
+                  <option>Chikmagalur Estate (Medium)</option>
+                  <option>Coorg Honey Reserve (Light)</option>
+                  <option>House Espresso Blend</option>
+                  <option>Nilgiri Decaf Roast</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div>
+              <p class="font-mono text-label-sm text-dark-on-surface-variant">SUBSCRIPTION TOTAL</p>
+              <p id="sub-price-display" class="font-mono text-headline-lg text-dark-secondary tabular-nums">₹299 / wk</p>
+            </div>
+            <button id="subscribe-btn" type="button" class="px-gutter-xl py-3.5 rounded-full bg-dark-secondary text-dark-on-secondary font-label text-label-lg hover:opacity-90 transition-opacity">
+              Start Bean Subscription
+            </button>
+          </div>
+          <p id="sub-confirm-msg" class="hidden font-body text-body-sm text-dark-tertiary"></p>
+        </div>
+
+        <!-- Bean Club Loyalty -->
+        <div class="lg:col-span-5 rounded-xl bg-dark-surface-container-high border border-dark-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-label-sm text-dark-secondary uppercase">BEAN CLUB LOYALTY</span>
+              <span id="loyalty-points-badge" class="px-3 py-1 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-mono text-label-sm tabular-nums">120 BEANS</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-dark-primary mt-2">Collect Beans, Unlock Perks</h3>
+            <p class="font-body text-body-sm text-dark-on-surface-variant mt-1">Earn 15 digital coffee beans with every demo order or workspace booking.</p>
+
+            <!-- Progress bar -->
+            <div class="mt-gutter-lg">
+              <div class="w-full h-3 rounded-full bg-dark-surface-container-lowest overflow-hidden">
+                <div id="loyalty-progress-bar" class="h-full bg-dark-secondary rounded-full transition-all duration-300" style="width: 60%;"></div>
+              </div>
+              <p id="loyalty-next-reward" class="font-mono text-label-sm text-dark-on-surface-variant mt-2">80 more beans to Free 250g Reserve Bag</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-redeem-cost="50" data-redeem-name="Free Espresso Shot" class="redeem-btn p-gutter-sm rounded-lg bg-dark-surface-container text-center border border-dark-outline-variant hover:border-dark-secondary">
+              <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">coffee</span>
+              <p class="font-label text-label-sm text-dark-on-surface mt-1">Espresso</p>
+              <p class="font-mono text-label-sm text-dark-secondary tabular-nums">50 Beans</p>
+            </button>
+            <button type="button" data-redeem-cost="90" data-redeem-name="Artisan Croissant" class="redeem-btn p-gutter-sm rounded-lg bg-dark-surface-container text-center border border-dark-outline-variant hover:border-dark-secondary">
+              <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">bakery_dining</span>
+              <p class="font-label text-label-sm text-dark-on-surface mt-1">Croissant</p>
+              <p class="font-mono text-label-sm text-dark-secondary tabular-nums">90 Beans</p>
+            </button>
+            <button type="button" data-redeem-cost="200" data-redeem-name="250g Reserve Bag" class="redeem-btn p-gutter-sm rounded-lg bg-dark-surface-container text-center border border-dark-outline-variant hover:border-dark-secondary">
+              <span class="material-symbols-outlined text-dark-secondary" aria-hidden="true">redeem</span>
+              <p class="font-label text-label-sm text-dark-on-surface mt-1">Bean Bag</p>
+              <p class="font-mono text-label-sm text-dark-secondary tabular-nums">200 Beans</p>
+            </button>
+          </div>
+          <p id="loyalty-feedback" class="hidden font-body text-body-sm text-dark-tertiary"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. INTERACTIVE GALLERY -->
+    <section id="gallery" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div>
+            <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">VISUAL JOURNAL</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-primary mt-1">
+              Captured at BEAN THEORY
+            </h2>
+          </div>
+          <span class="font-mono text-label-sm text-light-on-surface-variant">CLICK ANY PHOTO TO ENLARGE</span>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <button type="button" data-lightbox="../../images/drink_latte_art.jpg" data-caption="Rosetta latte art poured in handmade stoneware" class="lightbox-trigger group relative overflow-hidden rounded-lg aspect-square">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTzkYY_R1Flj92RdC_u0XQmqo8zD1lG1otrCa2yYkqkhPOAJwNdHYaBcyQivPIGw_o43JlHcWQ9Tepn5UXL1tTaoFjpMMDkLWbRzK1-KLFQh6PkLqaXhOveSwsVZ6zQdyOmMfoXB3tRWFEpfGHR8-v6dC3rOsuAIYMw98Q71WNadN33DAMmLhDHvaVp_eyxMG9Xf8KQ_swYcfeMdC1lCWNQWYR_ITlrQRaHnbT162ee8ZtX2F51YgHNQ" alt="Rosetta latte art" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </button>
+          <button type="button" data-lightbox="../../images/drink_espresso_tonic.jpg" data-caption="Blood Orange Espresso Tonic on travertine" class="lightbox-trigger group relative overflow-hidden rounded-lg aspect-square">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBG7UOIRVkVk0heqifqHpyMeJvtf_6GCzG_3QpN6YkSx7-rfQUFf0B6g_WStn_RqT7AqbrHG3C4jUWNyQ4V59yEwUyZaNkgRkHSI84dWpm12z34omYyyP9BZ9eeIRE9bZnLg3jSMvaOz3D8HGEUzkaOOedOOMWFh3LlN6MMo1dP3b7pK2iE93kFkqkI3plEUfPphgb0IpdYwuhsgcwNkNTT__G2zFp8Xt1dZTBruIpuER6GqihhXmkqx0Qdu9g" alt="Iced espresso tonic" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </button>
+          <button type="button" data-lightbox="../../images/bakery_croissant.jpg" alt="Flaky butter croissant" data-caption="48-hour laminated butter croissant &amp; cardamom knot" class="lightbox-trigger group relative overflow-hidden rounded-lg aspect-square">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8OdJ7BebSJxDV2VKsQZbbjlcAMdXSlQX5kTce07guVz4kWvdD-3Chgd36tYPxLSIFolS26rQ8jxrwe3yNvMe1KgN6A_p-gCAfY4xoCxopVaRRYku4yuHZMEBD6q_azJNw8dRgSBXhtJiD9qnnEtALyLqmT5ivH8_CTUqGYvUGLvbpoaF_XCwHx5bApU4TWudeqql1DOUT__NlUVbaNxQq9Wvo09WkiFFZe45vs3qw4HOFsO0Z6aFOeHI" alt="Artisan croissant" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </button>
+          <button type="button" data-lightbox="../../images/merch_bean_bag.jpg" data-caption="BEAN THEORY single-origin whole bean roast" class="lightbox-trigger group relative overflow-hidden rounded-lg aspect-square">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8iKknoduICW-SXRbHvCy6mdLxtqrFIKWYNLDdKrpwTp7nh02FRHKFuIPL6GwvbHnkOI7aT8T3Jf_Vu7W_jngYtfbymlWuFySYrx0wPfdnmb-BmdIRZpsPYXyF21P2MJbFYUdqTZu5ZshB34Kovrf_DwjO3g2R0k7oYaw97fR7T1agoxj38wNuhCSmSYoaLSYgHyvngvAD1efmystwG69fws7C7f8L8Uapk8-R-4ZoJl7hzcPW9GQ" alt="Specialty coffee bean bag" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. ABOUT US, TEAM & CONTACT -->
+    <section id="contact" class="py-24 px-gutter-md md:px-gutter-xl bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <span class="font-mono text-label-sm text-light-secondary uppercase tracking-wider">ABOUT &amp; VISIT</span>
+          <h2 class="font-display text-headline-lg text-light-primary">Rooted in Craft &amp; Conversation</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Founded in Bengaluru by roaster Ananya Rao and architect Kabir Mehta, BEAN THEORY bridges Indian estate specialty coffee with a calm, inspiring coworking studio.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+              <p class="font-mono text-label-sm text-light-secondary">LOCATION</p>
+              <p class="font-title text-title-md text-light-primary mt-1">100 Feet Road, Indiranagar</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Bengaluru, Karnataka 560038</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant">
+              <p class="font-mono text-label-sm text-light-secondary">OPENING HOURS</p>
+              <p class="font-title text-title-md text-light-primary mt-1">Mon–Fri: 07:30 – 22:30</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Sat–Sun: 08:00 – 23:00</p>
+            </div>
+          </div>
+
+          <!-- Interactive Map Placeholder -->
+          <div class="rounded-lg bg-light-surface-container border border-light-outline-variant p-gutter-lg flex items-center justify-between">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              </span>
+              <div>
+                <p class="font-title text-title-md text-light-primary">Interactive Map Pin</p>
+                <p class="font-body text-body-sm text-light-on-surface-variant">3 min walk from Indiranagar Metro • Valet &amp; cycle racks</p>
+              </div>
+            </div>
+            <span class="font-mono text-label-sm text-olive-leaf">12.9716° N</span>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contact-form" class="lg:col-span-6 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-md text-light-primary">Say Hello or Book a Private Event</h3>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-lg text-light-primary">Name</span>
+            <input id="contact-name" type="text" required placeholder="Your full name" class="rounded-md bg-light-surface border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-lg text-light-primary">Email</span>
+            <input id="contact-email" type="email" required placeholder="you@studio.in" class="rounded-md bg-light-surface border-light-outline-variant font-body text-body-md text-light-on-surface">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-lg text-light-primary">Message</span>
+            <textarea id="contact-msg" rows="3" required placeholder="Tell us about your team meetup, wholesale inquiry, or feedback..." class="rounded-md bg-light-surface border-light-outline-variant font-body text-body-md text-light-on-surface"></textarea>
+          </label>
+          <button type="submit" class="self-start px-gutter-xl py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+            Send Message
+          </button>
+          <p id="contact-feedback" class="hidden font-body text-body-sm text-olive-leaf"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark-surface text-dark-on-surface py-16 px-gutter-md md:px-gutter-xl border-t border-dark-outline-variant">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <span class="font-display text-headline-lg text-dark-primary">BEAN THEORY</span>
+        <p class="font-body text-body-md text-dark-on-surface-variant max-w-sm">
+          More Than Just a Cup. Indian specialty coffee roastery, playful digital craft, and creative coworking sanctuary in Bengaluru.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-2">
+        <p class="font-mono text-label-sm text-dark-secondary uppercase">EXPLORE</p>
+        <a href="#menu" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Coffee Menu</a>
+        <a href="#story" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Our Story</a>
+        <a href="#workspace" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Coworking Passes</a>
+        <a href="#community" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">Events</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <p class="font-mono text-label-sm text-dark-secondary uppercase">ROASTERY DISPATCH</p>
+        <form id="newsletter-form" class="flex gap-gutter-sm">
+          <input id="newsletter-email" type="email" required placeholder="Email for fresh drops" aria-label="Newsletter email" class="flex-1 rounded-full bg-dark-surface-container border-dark-outline-variant text-dark-on-surface font-body text-body-sm px-4 py-2">
+          <button type="submit" class="px-gutter-md py-2 rounded-full bg-dark-secondary text-dark-on-secondary font-label text-label-lg">Join</button>
+        </form>
+        <p id="newsletter-feedback" class="hidden font-body text-body-sm text-dark-tertiary"></p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-12 pt-gutter-lg border-t border-dark-outline-variant flex flex-wrap justify-between gap-gutter-md font-mono text-label-sm text-dark-on-surface-variant">
+      <span>© 2026 BEAN THEORY ROASTERS INDIA. DEMO FRONTEND EXPERIENCE.</span>
+      <span>HELLO@BEANTHEORY.IN</span>
+    </div>
+  </footer>
+
+  <!-- Slide-over Coffee Bag Drawer (fixed overlay, non-top-layer so custom cursor works) -->
+  <div id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" class="fixed inset-0 z-[60] hidden justify-end items-start p-gutter-md bg-light-on-surface/50">
+    <div id="cart-drawer-panel" class="sticky top-4 w-full max-w-md max-h-[870px] overflow-y-auto rounded-xl bg-light-surface text-light-on-surface border border-light-outline-variant p-gutter-lg shadow-2xl flex flex-col gap-gutter-lg" data-stitch-vh="max-h-[870px]===max-h-[85vh]">
+      <div>
+        <header class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+          <div>
+            <h2 id="cart-drawer-title" class="font-headline text-headline-md text-light-primary">Your Coffee Bag</h2>
+            <p class="font-mono text-label-sm text-light-on-surface-variant">SKIP THE LINE • COUNTER PICKUP</p>
+          </div>
+          <button id="close-cart-btn" type="button" aria-label="Close coffee bag" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center hover:bg-light-surface-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </header>
+        <div id="cart-items-container" class="py-gutter-md flex flex-col gap-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex justify-between font-body text-body-md">
+          <span class="text-light-on-surface-variant">Subtotal</span>
+          <span id="cart-subtotal" class="font-mono text-light-primary tabular-nums">₹0</span>
+        </div>
+        <div class="flex justify-between font-title text-title-lg">
+          <span class="text-light-primary">Total (incl. 5% GST)</span>
+          <span id="cart-total" class="font-mono text-light-secondary tabular-nums">₹0</span>
+        </div>
+        <button id="checkout-btn" type="button" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          Finalize Order &amp; Get Counter QR
+        </button>
+        <div id="checkout-confirmation" class="hidden rounded-xl bg-light-surface-container-low border-2 border-light-secondary p-gutter-md flex flex-col gap-gutter-sm"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Event Registration Modal (<dialog>) -->
+  <dialog id="event-modal" aria-labelledby="event-modal-title" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-lg max-w-md w-full shadow-2xl backdrop:bg-light-on-surface/50">
+    <form id="event-reg-form" class="flex flex-col gap-gutter-md">
+      <header class="flex items-start justify-between">
+        <div>
+          <h2 id="event-modal-title" class="font-headline text-headline-md text-light-primary">Register for Event</h2>
+          <p id="event-modal-subtitle" class="font-body text-body-sm text-light-on-surface-variant"></p>
+        </div>
+        <button id="close-event-modal" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <label class="flex flex-col gap-1">
+        <span class="font-label text-label-lg text-light-primary">Full Name</span>
+        <input id="event-reg-name" type="text" required placeholder="Jordan Lee" class="rounded-md bg-light-surface border-light-outline-variant font-body text-body-md">
+      </label>
+      <label class="flex flex-col gap-1">
+        <span class="font-label text-label-lg text-light-primary">Email</span>
+        <input id="event-reg-email" type="email" required placeholder="jordan@example.com" class="rounded-md bg-light-surface border-light-outline-variant font-body text-body-md">
+      </label>
+      <button type="submit" class="py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Confirm Spot</button>
+      <p id="event-reg-confirm" class="hidden font-body text-body-sm text-olive-leaf"></p>
+    </form>
+  </dialog>
+
+  <!-- Gallery Lightbox Modal (<dialog>) -->
+  <dialog id="lightbox-modal" aria-label="Image preview" class="rounded-xl bg-dark-surface text-dark-on-surface border border-dark-outline-variant p-gutter-md max-w-2xl w-full shadow-2xl backdrop:bg-dark-surface/80">
+    <div class="flex flex-col gap-gutter-sm">
+      <div class="flex justify-end">
+        <button id="close-lightbox-btn" type="button" aria-label="Close preview" class="w-9 h-9 rounded-full bg-dark-surface-container flex items-center justify-center text-dark-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <img id="lightbox-img" src alt class="w-full max-h-[716px] object-contain rounded-md" data-stitch-vh="max-h-[716px]===max-h-[70vh]">
+      <p id="lightbox-caption" class="font-body text-body-md text-dark-on-surface-variant text-center py-2"></p>
+    </div>
+  </dialog>
+
+  <!-- Mobile Navigation Drawer (<dialog>) -->
+  <dialog id="mobile-nav-drawer" aria-label="Mobile Navigation" class="ml-auto mr-0 my-0 min-h-[1024px] max-w-xs w-full bg-light-surface text-light-on-surface p-gutter-lg shadow-2xl backdrop:bg-light-on-surface/50" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex items-center justify-between pb-gutter-md border-b border-light-outline-variant">
+      <span class="font-display text-title-lg text-light-primary">BEAN THEORY</span>
+      <button id="close-mobile-nav" type="button" aria-label="Close navigation" class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col gap-gutter-md py-gutter-lg">
+      <a href="#home" class="mobile-nav-link font-title text-title-lg text-light-primary">Home</a>
+      <a href="#menu" class="mobile-nav-link font-title text-title-lg text-light-primary">Coffee Menu</a>
+      <a href="#story" class="mobile-nav-link font-title text-title-lg text-light-primary">Our Story</a>
+      <a href="#cafe" class="mobile-nav-link font-title text-title-lg text-light-primary">The Café</a>
+      <a href="#workspace" class="mobile-nav-link font-title text-title-lg text-light-primary">Workspace</a>
+      <a href="#community" class="mobile-nav-link font-title text-title-lg text-light-primary">Community</a>
+      <a href="#contact" class="mobile-nav-link font-title text-title-lg text-light-primary">Contact</a>
+    </nav>
+  </dialog>
+
+  <!-- Runtime Libraries (Classic Scripts, no ES module imports) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script data-stitch-original-script="ea5fe552fac08bdb===../../images/drink_latte_art.jpg|||f341351ab8c276f2===../../images/cafe_barista_pour.jpg|||ea5fe552fac08bdb===../../images/drink_latte_art.jpg|||ea5fe552fac08bdb===../../images/drink_latte_art.jpg|||ea5fe552fac08bdb===../../images/drink_latte_art.jpg|||54caa7f93aa8100f===../../images/drink_cold_brew.jpg|||54caa7f93aa8100f===../../images/drink_cold_brew.jpg|||0425f64be38ee862===../../images/drink_espresso_tonic.jpg|||0425f64be38ee862===../../images/drink_espresso_tonic.jpg|||177e1ad64edfe50a===../../images/bakery_croissant.jpg">
+    (function () {
+      // Safe storage helpers for sandboxed iframes
+      function safeGet(key, fallback) {
+        try {
+          var v = localStorage.getItem(key);
+          return v ? JSON.parse(v) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      // 1. NATIVE ANCHOR SCROLLING
+      document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          var targetId = anchor.getAttribute('href');
+          if (targetId && targetId.length > 1) {
+            var targetEl = document.querySelector(targetId);
+            if (targetEl) {
+              e.preventDefault();
+              targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          }
+        });
+      });
+
+      // 2. THREE.JS 3D COFFEE CUP HERO
+      (function initHero3D() {
+        var canvas = document.getElementById('hero-3d-canvas');
+        var fallback = document.getElementById('hero-webgl-fallback');
+        if (!canvas || typeof THREE === 'undefined') {
+          if (canvas) canvas.classList.add('hidden');
+          if (fallback) fallback.classList.remove('hidden');
+          return;
+        }
+
+        try {
+          var renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          var width = canvas.clientWidth || 520;
+          var height = canvas.clientHeight || 480;
+          renderer.setSize(width, height, false);
+
+          var scene = new THREE.Scene();
+          var camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 100);
+          camera.position.set(0, 1.4, 5.2);
+          camera.lookAt(0, 0.2, 0);
+
+          // Warm café lighting
+          var ambient = new THREE.AmbientLight(0xfff1e8, 1.2);
+          scene.add(ambient);
+          var keyLight = new THREE.DirectionalLight(0xffdbc8, 2.2);
+          keyLight.position.set(4, 6, 4);
+          scene.add(keyLight);
+          var rimLight = new THREE.PointLight(0xc86d2d, 1.6, 12);
+          rimLight.position.set(-3, 2, -2);
+          scene.add(rimLight);
+
+          // Cup Group
+          var cupGroup = new THREE.Group();
+          scene.add(cupGroup);
+
+          // Ceramic Cup Body
+          var cupGeo = new THREE.CylinderGeometry(1.15, 0.82, 1.85, 48);
+          var cupMat = new THREE.MeshStandardMaterial({ color: 0xfff8f5, roughness: 0.28, metalness: 0.05 });
+          var cupMesh = new THREE.Mesh(cupGeo, cupMat);
+          cupGroup.add(cupMesh);
+
+          // Cup Handle
+          var handleGeo = new THREE.TorusGeometry(0.45, 0.09, 16, 36, Math.PI);
+          var handleMesh = new THREE.Mesh(handleGeo, cupMat);
+          handleMesh.position.set(1.08, 0.05, 0);
+          handleMesh.rotation.z = -Math.PI / 2;
+          cupGroup.add(handleMesh);
+
+          // Espresso / Crema Surface
+          var coffeeGeo = new THREE.CircleGeometry(1.06, 48);
+          var coffeeMat = new THREE.MeshStandardMaterial({ color: 0x3b1f10, roughness: 0.35 });
+          var coffeeMesh = new THREE.Mesh(coffeeGeo, coffeeMat);
+          coffeeMesh.rotation.x = -Math.PI / 2;
+          coffeeMesh.position.y = 0.88;
+          cupGroup.add(coffeeMesh);
+
+          // Latte Foam Heart / Swirl Ring
+          var foamGeo = new THREE.RingGeometry(0.28, 0.52, 32);
+          var foamMat = new THREE.MeshBasicMaterial({ color: 0xfdeee4, side: THREE.DoubleSide });
+          var foamMesh = new THREE.Mesh(foamGeo, foamMat);
+          foamMesh.rotation.x = -Math.PI / 2;
+          foamMesh.position.y = 0.89;
+          cupGroup.add(foamMesh);
+
+          // Saucer
+          var saucerGeo = new THREE.CylinderGeometry(1.55, 1.1, 0.14, 48);
+          var saucerMesh = new THREE.Mesh(saucerGeo, cupMat);
+          saucerMesh.position.y = -0.96;
+          cupGroup.add(saucerMesh);
+
+          // Floating 3D Coffee Beans
+          var beans = [];
+          var beanGeo = new THREE.SphereGeometry(0.14, 16, 16);
+          beanGeo.scale(1, 1.35, 0.72);
+          var beanMat = new THREE.MeshStandardMaterial({ color: 0x4a2c1d, roughness: 0.45 });
+          for (var i = 0; i < 12; i++) {
+            var b = new THREE.Mesh(beanGeo, beanMat);
+            var angle = (i / 12) * Math.PI * 2;
+            var radius = 1.85 + (i % 3) * 0.35;
+            b.position.set(Math.cos(angle) * radius, (i % 4 - 1.5) * 0.55, Math.sin(angle) * radius);
+            b.rotation.set(i * 0.7, i * 1.1, 0.4);
+            b.userData = { angle: angle, radius: radius, speed: 0.3 + (i % 3) * 0.12, baseY: b.position.y };
+            scene.add(b);
+            beans.push(b);
+          }
+
+          var mouseX = 0, mouseY = 0;
+          window.addEventListener('pointermove', function (e) {
+            mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+            mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+          });
+
+          var clock = new THREE.Clock();
+          var isHeroVisible = true;
+          var rafId = null;
+          function animate() {
+            if (!isHeroVisible) {
+              rafId = null;
+              return;
+            }
+            rafId = requestAnimationFrame(animate);
+            var t = clock.getElapsedTime();
+            cupGroup.rotation.y += ((mouseX * 0.55 + Math.sin(t * 0.4) * 0.25) - cupGroup.rotation.y) * 0.06;
+            cupGroup.rotation.x += ((mouseY * 0.22 + 0.12) - cupGroup.rotation.x) * 0.06;
+
+            for (var j = 0; j < beans.length; j++) {
+              var bean = beans[j];
+              var a = bean.userData.angle + t * bean.userData.speed;
+              bean.position.x = Math.cos(a) * bean.userData.radius;
+              bean.position.z = Math.sin(a) * bean.userData.radius;
+              bean.position.y = bean.userData.baseY + Math.sin(t * 1.6 + j) * 0.15;
+              bean.rotation.x += 0.01;
+              bean.rotation.y += 0.015;
+            }
+            renderer.render(scene, camera);
+          }
+          if ('IntersectionObserver' in window) {
+            var heroObserver = new IntersectionObserver(function (entries) {
+              isHeroVisible = entries[0].isIntersecting;
+              if (isHeroVisible && !rafId) {
+                animate();
+              }
+            }, { threshold: 0.01 });
+            heroObserver.observe(canvas);
+          }
+          animate();
+
+          window.addEventListener('resize', function () {
+            var w = canvas.clientWidth;
+            var h = canvas.clientHeight;
+            if (w && h) {
+              camera.aspect = w / h;
+              camera.updateProjectionMatrix();
+              renderer.setSize(w, h, false);
+            }
+          });
+        } catch (err) {
+          canvas.classList.add('hidden');
+          if (fallback) fallback.classList.remove('hidden');
+        }
+      })();
+
+      // 3. CUSTOM COFFEE BEAN CURSOR
+      (function initCursor() {
+        var cursorEl = document.getElementById('bean-cursor');
+        var toggleBtn = document.getElementById('cursor-toggle-btn');
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var isTouch = 'ontouchstart' in window && window.innerWidth < 768;
+        var enabled = !reduced && !isTouch;
+
+        function syncCursorState() {
+          if (enabled) {
+            document.body.classList.add('custom-cursor-active');
+            if (cursorEl) cursorEl.style.opacity = '1';
+          } else {
+            document.body.classList.remove('custom-cursor-active');
+            if (cursorEl) cursorEl.style.opacity = '0';
+          }
+        }
+        syncCursorState();
+
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', function () {
+            enabled = !enabled;
+            syncCursorState();
+          });
+        }
+
+        window.addEventListener('pointermove', function (e) {
+          if (!enabled || !cursorEl) return;
+          cursorEl.style.left = e.clientX + 'px';
+          cursorEl.style.top = e.clientY + 'px';
+          var target = e.target;
+          if (target && target.closest && target.closest('a, button, select, input')) {
+            cursorEl.classList.add('expanded');
+          } else {
+            cursorEl.classList.remove('expanded');
+          }
+        });
+      })();
+
+      // 4. STORYTELLING STAGES
+      var storyStages = [
+        { badge: 'STAGE 01 / 04', title: 'High-Altitude Sourcing', desc: 'Hand-picked ripe cherries at 1,850m in Tarrazú & Yirgacheffe.' },
+        { badge: 'STAGE 02 / 04', title: 'Small-Batch Drum Roasting', desc: 'Roasted to 205°C to unlock toasted hazelnut, caramel, and bright citrus.' },
+        { badge: 'STAGE 03 / 04', title: 'Precision Grind & Brew', desc: 'Burr-ground fresh to order and extracted with 93°C mineral-balanced water.' },
+        { badge: 'STAGE 04 / 04', title: 'The Perfect Cup', desc: 'Poured with silky micro-foam into warm stoneware—ready for great ideas.' }
+      ];
+      document.querySelectorAll('.story-step-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-story-step'), 10);
+          var s = storyStages[idx];
+          document.getElementById('story-stage-badge').textContent = s.badge;
+          document.getElementById('story-stage-title').textContent = s.title;
+          document.getElementById('story-stage-desc').textContent = s.desc;
+          document.querySelectorAll('.story-step-btn').forEach(function (b) {
+            b.classList.remove('border-2', 'border-dark-secondary', 'bg-dark-surface-container-high');
+            b.classList.add('border', 'border-dark-outline-variant', 'bg-dark-surface-container-low');
+          });
+          btn.classList.remove('border', 'border-dark-outline-variant', 'bg-dark-surface-container-low');
+          btn.classList.add('border-2', 'border-dark-secondary', 'bg-dark-surface-container-high');
+        });
+      });
+
+      // 5. MASCOT INTERACTIONS
+      document.querySelectorAll('.mascot-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-mascot');
+          var quote = btn.getAttribute('data-quote');
+          document.getElementById('mascot-speech-name').textContent = name + ' says:';
+          document.getElementById('mascot-speech-text').textContent = '"' + quote + '"';
+        });
+      });
+
+      // 6. COFFEE MENU DATA, FILTERING & CART DRAWER (INR)
+      function formatINR(val) {
+        return '₹' + Math.round(val).toLocaleString('en-IN');
+      }
+
+      var categories = ['All', 'Espresso', 'Americano', 'Cappuccino', 'Flat White', 'Latte', 'Mocha', 'Cold Brew', 'Iced Coffee', 'Signature Drinks', 'Bakery & Snacks'];
+      var products = [
+        { id: 1, name: 'Velvet Double Espresso', category: 'Espresso', price: 89, desc: 'Syrupy crema with dark cacao & toasted almond finish.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBTzkYY_R1Flj92RdC_u0XQmqo8zD1lG1otrCa2yYkqkhPOAJwNdHYaBcyQivPIGw_o43JlHcWQ9Tepn5UXL1tTaoFjpMMDkLWbRzK1-KLFQh6PkLqaXhOveSwsVZ6zQdyOmMfoXB3tRWFEpfGHR8-v6dC3rOsuAIYMw98Q71WNadN33DAMmLhDHvaVp_eyxMG9Xf8KQ_swYcfeMdC1lCWNQWYR_ITlrQRaHnbT162ee8ZtX2F51YgHNQ', temp: ['Hot'] },
+        { id: 2, name: 'Long Black Americano', category: 'Americano', price: 99, desc: 'Double ristretto pulled over 92°C remineralized water.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDt8nDlmvuvP1kqb0FgodpUhle7TIZCW1D9mLWdRXUhygy28YF3vC7zU4YvzAELzEmmWkSNobcNoW7yxE8bycyHj94CzaL3B4f7IMdz1uc48AM7KbaGnysaOHkbb-BCzlbrL0BsXrP233TcMg44Hd1p2W_yMlufsAIWJy2N8pZEcXKep2g0yKgisZsCF4I5_kd1jz36OsrNfNOS--60mevcxhygUyoEqzZaf0YpTdx_Pz0-D2O4nccJED3s', temp: ['Hot', 'Iced'] },
+        { id: 3, name: 'Classic Cappuccino', category: 'Cappuccino', price: 119, desc: 'Equal parts rich espresso, steamed milk, and dense micro-foam.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBTzkYY_R1Flj92RdC_u0XQmqo8zD1lG1otrCa2yYkqkhPOAJwNdHYaBcyQivPIGw_o43JlHcWQ9Tepn5UXL1tTaoFjpMMDkLWbRzK1-KLFQh6PkLqaXhOveSwsVZ6zQdyOmMfoXB3tRWFEpfGHR8-v6dC3rOsuAIYMw98Q71WNadN33DAMmLhDHvaVp_eyxMG9Xf8KQ_swYcfeMdC1lCWNQWYR_ITlrQRaHnbT162ee8ZtX2F51YgHNQ', temp: ['Hot'] },
+        { id: 4, name: 'Oat Flat White', category: 'Flat White', price: 139, desc: 'Micro-textured barista oat milk over a sweet double shot.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBTzkYY_R1Flj92RdC_u0XQmqo8zD1lG1otrCa2yYkqkhPOAJwNdHYaBcyQivPIGw_o43JlHcWQ9Tepn5UXL1tTaoFjpMMDkLWbRzK1-KLFQh6PkLqaXhOveSwsVZ6zQdyOmMfoXB3tRWFEpfGHR8-v6dC3rOsuAIYMw98Q71WNadN33DAMmLhDHvaVp_eyxMG9Xf8KQ_swYcfeMdC1lCWNQWYR_ITlrQRaHnbT162ee8ZtX2F51YgHNQ', temp: ['Hot'] },
+        { id: 5, name: 'Salted Caramel Latte', category: 'Latte', price: 149, desc: 'House-made burnt caramel reduction with silky steamed milk.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBTzkYY_R1Flj92RdC_u0XQmqo8zD1lG1otrCa2yYkqkhPOAJwNdHYaBcyQivPIGw_o43JlHcWQ9Tepn5UXL1tTaoFjpMMDkLWbRzK1-KLFQh6PkLqaXhOveSwsVZ6zQdyOmMfoXB3tRWFEpfGHR8-v6dC3rOsuAIYMw98Q71WNadN33DAMmLhDHvaVp_eyxMG9Xf8KQ_swYcfeMdC1lCWNQWYR_ITlrQRaHnbT162ee8ZtX2F51YgHNQ', temp: ['Hot', 'Iced'] },
+        { id: 6, name: 'Valrhona Dark Mocha', category: 'Mocha', price: 159, desc: '70% single-origin dark chocolate melted into espresso.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDzo5SUTN00udkNBKEOLJBHJRS9TenBAZcfwSegq49bEnnV0H3zWBRrsF-D_a3yl2gWzYIh5qbgibuDt0M8JYhgMuxoFGQQKhJhSdpjyFIZv1JUWh5rwu_XDPfo8wEIlEsM4DgUOapLDTuOat2iH90_DDGtUEVWKb5uu0otqeg2hzoqBwakcjZmK-tdKZ3BKTlABqHc5vdBaxR87Mlj4WtzCGOaJnhakMsQNe8Q95povhiO-itaW4Effg', temp: ['Hot', 'Iced'] },
+        { id: 7, name: 'Chikmagalur 18h Cold Brew', category: 'Cold Brew', price: 139, desc: 'Slow-dripped over crystal ice for bright berry clarity.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDzo5SUTN00udkNBKEOLJBHJRS9TenBAZcfwSegq49bEnnV0H3zWBRrsF-D_a3yl2gWzYIh5qbgibuDt0M8JYhgMuxoFGQQKhJhSdpjyFIZv1JUWh5rwu_XDPfo8wEIlEsM4DgUOapLDTuOat2iH90_DDGtUEVWKb5uu0otqeg2hzoqBwakcjZmK-tdKZ3BKTlABqHc5vdBaxR87Mlj4WtzCGOaJnhakMsQNe8Q95povhiO-itaW4Effg', temp: ['Iced'] },
+        { id: 8, name: 'Iced Brown Sugar Shaken', category: 'Iced Coffee', price: 149, desc: 'Shaken double espresso with cinnamon, jaggery & oat milk.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBG7UOIRVkVk0heqifqHpyMeJvtf_6GCzG_3QpN6YkSx7-rfQUFf0B6g_WStn_RqT7AqbrHG3C4jUWNyQ4V59yEwUyZaNkgRkHSI84dWpm12z34omYyyP9BZ9eeIRE9bZnLg3jSMvaOz3D8HGEUzkaOOedOOMWFh3LlN6MMo1dP3b7pK2iE93kFkqkI3plEUfPphgb0IpdYwuhsgcwNkNTT__G2zFp8Xt1dZTBruIpuER6GqihhXmkqx0Qdu9g', temp: ['Iced'] },
+        { id: 9, name: 'Blood Orange Espresso Tonic', category: 'Signature Drinks', price: 169, desc: 'Botanical tonic, bright estate espresso & charred orange peel.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBG7UOIRVkVk0heqifqHpyMeJvtf_6GCzG_3QpN6YkSx7-rfQUFf0B6g_WStn_RqT7AqbrHG3C4jUWNyQ4V59yEwUyZaNkgRkHSI84dWpm12z34omYyyP9BZ9eeIRE9bZnLg3jSMvaOz3D8HGEUzkaOOedOOMWFh3LlN6MMo1dP3b7pK2iE93kFkqkI3plEUfPphgb0IpdYwuhsgcwNkNTT__G2zFp8Xt1dZTBruIpuER6GqihhXmkqx0Qdu9g', temp: ['Iced'] },
+        { id: 10, name: '48h Butter Croissant', category: 'Bakery & Snacks', price: 99, desc: 'Shatteringly crisp French butter pastry baked every morning.', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA8OdJ7BebSJxDV2VKsQZbbjlcAMdXSlQX5kTce07guVz4kWvdD-3Chgd36tYPxLSIFolS26rQ8jxrwe3yNvMe1KgN6A_p-gCAfY4xoCxopVaRRYku4yuHZMEBD6q_azJNw8dRgSBXhtJiD9qnnEtALyLqmT5ivH8_CTUqGYvUGLvbpoaF_XCwHx5bApU4TWudeqql1DOUT__NlUVbaNxQq9Wvo09WkiFFZe45vs3qw4HOFsO0Z6aFOeHI', temp: ['Warm'] }
+      ];
+
+      var activeCat = 'All';
+      var searchQuery = '';
+      var cart = safeGet('bt_cart', []);
+
+      function renderCategories() {
+        var wrap = document.getElementById('menu-category-chips');
+        wrap.innerHTML = '';
+        categories.forEach(function (cat) {
+          var isAct = cat === activeCat;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+          btn.className = isAct
+            ? 'px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors'
+            : 'px-gutter-md py-2 rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-variant transition-colors';
+          btn.textContent = cat;
+          btn.addEventListener('click', function () {
+            activeCat = cat;
+            renderCategories();
+            renderProducts();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderProducts() {
+        var grid = document.getElementById('menu-product-grid');
+        grid.innerHTML = '';
+        var filtered = products.filter(function (p) {
+          var matchCat = activeCat === 'All' || p.category === activeCat;
+          var matchSearch = p.name.toLowerCase().indexOf(searchQuery) !== -1 || p.desc.toLowerCase().indexOf(searchQuery) !== -1;
+          return matchCat && matchSearch;
+        });
+
+        if (!filtered.length) {
+          grid.innerHTML = '<p class="col-span-full font-body text-body-lg text-light-on-surface-variant py-8">No drinks matched your search. Try another roast or category!</p>';
+          return;
+        }
+
+        filtered.forEach(function (p) {
+          var card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md hover:-translate-y-1 transition-transform duration-state-change shadow-sm';
+
+          card.innerHTML =
+            '<div class="flex flex-col gap-gutter-md">' +
+              '<div class="relative overflow-hidden rounded-md aspect-square bg-light-surface-container">' +
+                '<img src="' + p.img + '" alt="' + p.name + '" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">' +
+                '<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container-lowest/90 font-mono text-label-sm text-light-primary">' + p.category + '</span>' +
+              '</div>' +
+              '<div class="flex items-start justify-between gap-gutter-sm">' +
+                '<h3 class="font-title text-title-md text-light-primary">' + p.name + '</h3>' +
+                '<span class="font-mono text-title-md text-light-secondary tabular-nums">' + formatINR(p.price) + '</span>' +
+              '</div>' +
+              '<p class="font-body text-body-sm text-light-on-surface-variant text-balance">' + p.desc + '</p>' +
+            '</div>' +
+            '<div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">' +
+              '<div class="flex items-center gap-1">' +
+                '<select aria-label="Select size" class="size-sel rounded-full bg-light-surface-container-lowest border-light-outline-variant font-mono text-label-sm py-1 px-2.5 text-light-on-surface">' +
+                  '<option value="Regular|0">Reg</option>' +
+                  '<option value="Large|25">Lg (+₹25)</option>' +
+                '</select>' +
+                '<select aria-label="Select temperature" class="temp-sel rounded-full bg-light-surface-container-lowest border-light-outline-variant font-mono text-label-sm py-1 px-2.5 text-light-on-surface">' +
+                  p.temp.map(function (t) { return '<option>' + t + '</option>'; }).join('') +
+                '</select>' +
+              '</div>' +
+              '<button type="button" class="add-to-cart-btn inline-flex items-center gap-1.5 px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">' +
+                '<span class="material-symbols-outlined text-body-md" aria-hidden="true">add_shopping_cart</span>' +
+                '<span>Add</span>' +
+              '</button>' +
+            '</div>';
+
+          var addBtn = card.querySelector('.add-to-cart-btn');
+          addBtn.addEventListener('click', function () {
+            var sizeVal = card.querySelector('.size-sel').value.split('|');
+            var tempVal = card.querySelector('.temp-sel').value;
+            var finalPrice = p.price + parseFloat(sizeVal[1]);
+            addToCart({ id: p.id + '-' + sizeVal[0] + '-' + tempVal, name: p.name + ' (' + sizeVal[0] + ', ' + tempVal + ')', price: finalPrice, qty: 1 });
+            addBtn.innerHTML = '<span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span><span>Added</span>';
+            setTimeout(function () {
+              addBtn.innerHTML = '<span class="material-symbols-outlined text-body-md" aria-hidden="true">add_shopping_cart</span><span>Add</span>';
+            }, 900);
+          });
+
+          grid.appendChild(card);
+        });
+      }
+
+      document.getElementById('menu-search-input').addEventListener('input', function (e) {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderProducts();
+      });
+
+      function addToCart(item) {
+        var found = cart.find(function (c) { return c.id === item.id; });
+        if (found) found.qty += 1;
+        else cart.push(item);
+        safeSet('bt_cart', cart);
+        renderCart();
+      }
+
+      function renderCart() {
+        var count = cart.reduce(function (sum, i) { return sum + i.qty; }, 0);
+        document.getElementById('cart-count-badge').textContent = count;
+
+        var container = document.getElementById('cart-items-container');
+        container.innerHTML = '';
+        if (!cart.length) {
+          container.innerHTML = '<p class="font-body text-body-md text-light-on-surface-variant py-8 text-center">Your coffee bag is empty. Pick a roast from the menu!</p>';
+          document.getElementById('cart-subtotal').textContent = '₹0';
+          document.getElementById('cart-total').textContent = '₹0';
+          return;
+        }
+
+        var subtotal = 0;
+        cart.forEach(function (item, idx) {
+          subtotal += item.price * item.qty;
+          var row = document.createElement('div');
+          row.className = 'flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant';
+          row.innerHTML =
+            '<div>' +
+              '<p class="font-title text-body-md font-semibold text-light-primary">' + item.name + '</p>' +
+              '<p class="font-mono text-label-sm text-light-secondary tabular-nums">' + formatINR(item.price * item.qty) + '</p>' +
+            '</div>' +
+            '<div class="flex items-center gap-1">' +
+              '<button type="button" aria-label="Decrease quantity" class="qty-dec w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono">-</button>' +
+              '<span class="font-mono text-body-sm w-6 text-center tabular-nums">' + item.qty + '</span>' +
+              '<button type="button" aria-label="Increase quantity" class="qty-inc w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-mono">+</button>' +
+            '</div>';
+          row.querySelector('.qty-dec').addEventListener('click', function () {
+            if (item.qty > 1) item.qty -= 1;
+            else cart.splice(idx, 1);
+            safeSet('bt_cart', cart);
+            renderCart();
+          });
+          row.querySelector('.qty-inc').addEventListener('click', function () {
+            item.qty += 1;
+            safeSet('bt_cart', cart);
+            renderCart();
+          });
+          container.appendChild(row);
+        });
+
+        var total = subtotal * 1.05;
+        document.getElementById('cart-subtotal').textContent = formatINR(subtotal);
+        document.getElementById('cart-total').textContent = formatINR(total);
+      }
+
+      var cartDrawer = document.getElementById('cart-drawer');
+      function openCartDrawer() {
+        document.getElementById('checkout-confirmation').classList.add('hidden');
+        cartDrawer.classList.remove('hidden');
+        cartDrawer.classList.add('flex');
+      }
+      function closeCartDrawer() {
+        cartDrawer.classList.add('hidden');
+        cartDrawer.classList.remove('flex');
+      }
+      document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+      document.getElementById('close-cart-btn').addEventListener('click', closeCartDrawer);
+      cartDrawer.addEventListener('click', function (e) {
+        if (e.target === cartDrawer) closeCartDrawer();
+      });
+
+      // Loyalty points state
+      var beanPoints = safeGet('bt_beans', 120);
+      function renderLoyalty() {
+        document.getElementById('loyalty-points-badge').textContent = beanPoints + ' BEANS';
+        var pct = Math.min(100, Math.round((beanPoints / 200) * 100));
+        document.getElementById('loyalty-progress-bar').style.width = pct + '%';
+        var rem = Math.max(0, 200 - beanPoints);
+        document.getElementById('loyalty-next-reward').textContent = rem === 0 ? 'Reserve Bag unlocked! Redeem below.' : rem + ' more beans to Free 250g Reserve Bag';
+      }
+      renderLoyalty();
+
+      function buildPickupQrSvg(seed) {
+        var size = 9;
+        var rects = '';
+        for (var r = 0; r < size; r++) {
+          for (var c = 0; c < size; c++) {
+            var isFinder = (r < 3 && c < 3) || (r < 3 && c >= size - 3) || (r >= size - 3 && c < 3);
+            var bit = isFinder ? 1 : ((seed * (r + 3) + c * 7 + r * c) % 3 !== 0 ? 1 : 0);
+            if (bit) {
+              rects += '<rect x="' + (c * 10 + 5) + '" y="' + (r * 10 + 5) + '" width="8" height="8" rx="1.5" fill="#31170A"/>';
+            }
+          }
+        }
+        return '<svg viewBox="0 0 100 100" class="w-24 h-24 rounded-md bg-light-surface-container-lowest p-1 border border-light-outline-variant shrink-0" aria-label="Counter pickup QR code">' + rects + '</svg>';
+      }
+
+      document.getElementById('checkout-btn').addEventListener('click', function () {
+        if (!cart.length) return;
+        var orderNum = Math.floor(1000 + Math.random() * 9000);
+        var counterToken = 'C-' + String(Math.floor(10 + Math.random() * 89));
+        var orderItemsSummary = cart.map(function (i) { return i.qty + '× ' + i.name; }).join(', ');
+        var paidTotal = formatINR(cart.reduce(function (s, i) { return s + i.price * i.qty; }, 0) * 1.05);
+
+        beanPoints += 25;
+        safeSet('bt_beans', beanPoints);
+        renderLoyalty();
+
+        var conf = document.getElementById('checkout-confirmation');
+        conf.innerHTML =
+          '<div class="flex items-center justify-between gap-2">' +
+            '<span class="px-2.5 py-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-sm">SKIP THE LINE PASS</span>' +
+            '<span class="font-mono text-label-sm text-olive-leaf">READY IN ~4 MINS</span>' +
+          '</div>' +
+          '<div class="flex items-center gap-gutter-md pt-1">' +
+            buildPickupQrSvg(orderNum) +
+            '<div class="flex flex-col gap-1">' +
+              '<p class="font-mono text-label-sm text-light-on-surface-variant">ORDER ID</p>' +
+              '<p class="font-mono text-headline-md text-light-primary tabular-nums">#BT-' + orderNum + '</p>' +
+              '<p class="font-mono text-label-sm text-light-secondary">COUNTER TOKEN: ' + counterToken + ' • ' + paidTotal + '</p>' +
+            '</div>' +
+          '</div>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant"><strong>Items:</strong> ' + orderItemsSummary + '</p>' +
+          '<p class="font-body text-body-sm text-light-primary font-semibold">Show this QR code or Order ID at the Express Pickup Counter — no waiting in line!</p>';
+        conf.classList.remove('hidden');
+
+        cart = [];
+        safeSet('bt_cart', cart);
+        renderCart();
+      });
+
+      renderCategories();
+      renderProducts();
+      renderCart();
+
+      // 7. FLOOR PLAN INTERACTION
+      var zones = {
+        bar: { badge: 'AVAILABLE NOW', title: 'The Espresso Bar', desc: 'Sit front-row with our head baristas, sample experimental micro-lots, and enjoy fast counter service.', specs: ['1 Gbps Wi-Fi', 'Tasting Flights'] },
+        community: { badge: '6 SEATS OPEN', title: 'Community Oak Table', desc: 'Spacious solid-oak coworking table with recessed USB-C power outlets and warm pendant lighting.', specs: ['1 Gbps Wi-Fi', 'USB-C Power', 'Collaborative'] },
+        quiet: { badge: '3 BOOTHS OPEN', title: 'Quiet Focus Booths', desc: 'Acoustic timber booths engineered for deep coding, writing, and distraction-free work.', specs: ['Whisper Quiet', 'Ergonomic', 'Power Outlets'] },
+        pod: { badge: 'BOOKABLE BY HOUR', title: 'Private Glass Pod', desc: 'Sound-insulated 4–6 person meeting pod with 4K display and bottomless batch-brew carafe.', specs: ['4K Display', 'Whiteboard', 'Coffee Carafe'] },
+        patio: { badge: 'SUNNY COURTYARD', title: 'Olive Courtyard Patio', desc: 'Breezy outdoor terrace shaded by olive trees with heaters for crisp mornings.', specs: ['Pet Friendly', 'Outdoor Power', 'Natural Light'] }
+      };
+      document.querySelectorAll('.floor-zone-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var z = zones[btn.getAttribute('data-zone')];
+          document.getElementById('zone-detail-badge').textContent = z.badge;
+          document.getElementById('zone-detail-title').textContent = z.title;
+          document.getElementById('zone-detail-desc').textContent = z.desc;
+          document.getElementById('zone-detail-specs').innerHTML = z.specs.map(function (s) {
+            return '<span class="px-gutter-md py-1.5 rounded-full bg-light-surface-container font-mono text-label-sm text-light-on-surface">' + s + '</span>';
+          }).join('');
+        });
+      });
+
+      // 8. WORKSPACE PASSES & BOOKING FLOW (INR)
+      var passes = [
+        { name: '2-Hour Work Pass', price: 99, unit: '/ 2 hrs', perk: '1 Espresso + 1 Gbps Wi-Fi', status: 'Available' },
+        { name: 'Half-Day Pass', price: 179, unit: '/ 4 hrs', perk: '1 Coffee + Pastry + Power', status: 'Available' },
+        { name: 'Full-Day Pass', price: 299, unit: '/ day', perk: '2 Specialty Coffees + Quiet Desk', status: 'Popular' },
+        { name: 'Weekly Membership', price: 1199, unit: '/ week', perk: 'Unlimited Drip + Priority Seat', status: '4 Left' },
+        { name: 'Monthly Membership', price: 3499, unit: '/ month', perk: 'All-Access + 2 Pod Hrs/wk', status: 'Open' }
+      ];
+      var passGrid = document.getElementById('workspace-passes-grid');
+      passes.forEach(function (ps) {
+        var el = document.createElement('article');
+        el.className = 'rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-sm';
+        el.innerHTML =
+          '<div>' +
+            '<span class="font-mono text-label-sm text-light-secondary uppercase">' + ps.status + '</span>' +
+            '<h3 class="font-title text-title-md text-light-primary mt-1">' + ps.name + '</h3>' +
+            '<p class="font-mono text-headline-md text-light-primary tabular-nums mt-2">' + formatINR(ps.price) + '<span class="text-body-sm text-light-on-surface-variant">' + ps.unit + '</span></p>' +
+          '</div>' +
+          '<p class="font-body text-body-sm text-light-on-surface-variant text-balance">' + ps.perk + '</p>';
+        passGrid.appendChild(el);
+      });
+
+      function updateBookingSummary() {
+        var passRaw = document.getElementById('book-pass').value.split('|');
+        var zone = document.getElementById('book-zone').value;
+        var seats = parseInt(document.getElementById('book-seats').value || '1', 10);
+        var total = parseFloat(passRaw[1]) * seats;
+        document.getElementById('summary-pass-name').textContent = passRaw[0];
+        document.getElementById('summary-zone-name').textContent = zone + ' • ' + seats + (seats === 1 ? ' Seat' : ' Seats');
+        document.getElementById('summary-total-price').textContent = formatINR(total);
+      }
+      ['book-pass', 'book-zone', 'book-seats'].forEach(function (id) {
+        document.getElementById(id).addEventListener('change', updateBookingSummary);
+      });
+      var dateInput = document.getElementById('book-date');
+      if (dateInput) dateInput.valueAsDate = new Date();
+
+      document.getElementById('workspace-booking-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('book-name').value.trim();
+        var passRaw = document.getElementById('book-pass').value.split('|');
+        var zone = document.getElementById('book-zone').value;
+        var date = document.getElementById('book-date').value;
+        var msg = 'Reserved for ' + name + ': ' + passRaw[0] + ' in ' + zone + ' on ' + date + '. +15 Bean Club points added!';
+        var banner = document.getElementById('booking-confirmation-banner');
+        banner.textContent = msg;
+        banner.classList.remove('hidden');
+        safeSet('bt_last_booking', { name: name, pass: passRaw[0], zone: zone, date: date });
+        beanPoints += 15;
+        safeSet('bt_beans', beanPoints);
+        renderLoyalty();
+      });
+
+      // 9. COMMUNITY EVENTS & MODAL REGISTRATION
+      var events = [
+        { title: 'Latte Art Throwdown', date: 'Fri, Dec 12 • 18:30', spots: '8 spots left', desc: 'Friendly bracket-style pouring competition with local baristas.' },
+        { title: 'Founders & Devs Coffee', date: 'Tue, Dec 16 • 08:30', spots: '12 spots left', desc: 'Casual morning lightning demos over single-origin pour-overs.' },
+        { title: 'Sensory Cupping Workshop', date: 'Sat, Dec 20 • 11:00', spots: '5 spots left', desc: 'Taste 6 washed vs. natural process coffees side by side.' },
+        { title: 'Board Games & Cold Brew', date: 'Sun, Dec 21 • 17:00', spots: '15 spots left', desc: 'Unwind with Catan, Wingspan, and Kyoto cold brew flights.' }
+      ];
+      var eventsGrid = document.getElementById('events-grid');
+      var eventModal = document.getElementById('event-modal');
+      events.forEach(function (ev) {
+        var card = document.createElement('article');
+        card.className = 'rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md';
+        card.innerHTML =
+          '<div>' +
+            '<span class="font-mono text-label-sm text-light-secondary uppercase">' + ev.date + '</span>' +
+            '<h3 class="font-title text-title-md text-light-primary mt-1">' + ev.title + '</h3>' +
+            '<p class="font-body text-body-sm text-light-on-surface-variant mt-2 text-balance">' + ev.desc + '</p>' +
+          '</div>' +
+          '<div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">' +
+            '<span class="font-mono text-label-sm text-olive-leaf">' + ev.spots + '</span>' +
+            '<button type="button" class="reg-event-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container">Register</button>' +
+          '</div>';
+        card.querySelector('.reg-event-btn').addEventListener('click', function () {
+          document.getElementById('event-modal-subtitle').textContent = ev.title + ' • ' + ev.date;
+          document.getElementById('event-reg-confirm').classList.add('hidden');
+          eventModal.showModal();
+        });
+        eventsGrid.appendChild(card);
+      });
+      document.getElementById('close-event-modal').addEventListener('click', function () { eventModal.close(); });
+      document.getElementById('event-reg-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var n = document.getElementById('event-reg-name').value.trim();
+        var conf = document.getElementById('event-reg-confirm');
+        conf.textContent = 'You are on the guest list, ' + n + '! Check your inbox for your demo pass.';
+        conf.classList.remove('hidden');
+      });
+
+      // 10. SUBSCRIPTION & LOYALTY REDEMPTION
+      var subFreq = 'Weekly';
+      document.querySelectorAll('.sub-freq-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          subFreq = btn.getAttribute('data-sub-freq');
+          var price = parseFloat(btn.getAttribute('data-sub-price'));
+          document.getElementById('sub-price-display').textContent = formatINR(price) + (subFreq === 'Weekly' ? ' / wk' : ' / mo');
+          document.querySelectorAll('.sub-freq-btn').forEach(function (b) {
+            b.className = 'sub-freq-btn flex-1 py-2.5 px-3 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg';
+          });
+          btn.className = 'sub-freq-btn flex-1 py-2.5 px-3 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg';
+        });
+      });
+      document.getElementById('subscribe-btn').addEventListener('click', function () {
+        var roast = document.getElementById('sub-roast-select').value;
+        var msg = document.getElementById('sub-confirm-msg');
+        msg.textContent = 'Demo subscription started: ' + subFreq + ' delivery of ' + roast + '.';
+        msg.classList.remove('hidden');
+      });
+      document.querySelectorAll('.redeem-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var cost = parseInt(btn.getAttribute('data-redeem-cost'), 10);
+          var reward = btn.getAttribute('data-redeem-name');
+          var fb = document.getElementById('loyalty-feedback');
+          if (beanPoints >= cost) {
+            beanPoints -= cost;
+            safeSet('bt_beans', beanPoints);
+            renderLoyalty();
+            fb.textContent = 'Redeemed ' + reward + '! Show code BT-CLUB at the espresso bar.';
+          } else {
+            fb.textContent = 'Need ' + (cost - beanPoints) + ' more beans to unlock ' + reward + '.';
+          }
+          fb.classList.remove('hidden');
+        });
+      });
+
+      // 11. GALLERY LIGHTBOX
+      var lightbox = document.getElementById('lightbox-modal');
+      document.querySelectorAll('.lightbox-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.getElementById('lightbox-img').src = btn.getAttribute('data-lightbox');
+          document.getElementById('lightbox-caption').textContent = btn.getAttribute('data-caption');
+          lightbox.showModal();
+        });
+      });
+      document.getElementById('close-lightbox-btn').addEventListener('click', function () { lightbox.close(); });
+
+      // 12. CONTACT, NEWSLETTER & MOBILE NAV
+      document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var fb = document.getElementById('contact-feedback');
+        fb.textContent = 'Thanks for reaching out! Our café team will reply within 24 hours.';
+        fb.classList.remove('hidden');
+        e.target.reset();
+      });
+      document.getElementById('newsletter-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var fb = document.getElementById('newsletter-feedback');
+        fb.textContent = 'Welcome to the Roastery Dispatch! Watch for Tuesday roast notes.';
+        fb.classList.remove('hidden');
+        e.target.reset();
+      });
+
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('mobile-menu-btn').addEventListener('click', function () { mobileDrawer.showModal(); });
+      document.getElementById('close-mobile-nav').addEventListener('click', function () { mobileDrawer.close(); });
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () { mobileDrawer.close(); });
+      });
+    })();
+  </script>
+
+
+</body></html>
